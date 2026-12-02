@@ -8,7 +8,7 @@
   Si alguien fijó uno a mano en la base, no se pisa. Los módulos del núcleo (`is_core`) no se venden y no tienen precio.
 - **Para cambiar un precio después:** actualizarlo directo en la base (`UPDATE plugins SET price_cents = … WHERE code = …`) y
   reflejarlo en el JSON. La prueba `pricing.test.ts` obliga a que todo módulo tenga precio y vigila los paquetes típicos
-  (por ejemplo, facturar = 9,99 USD; contabilidad completa desde cero = 42,96 USD, por debajo de los 55 USD de Contífico).
+  (por ejemplo, facturar = 9,99 USD; contabilidad completa desde cero = 32,97 USD, por debajo de los 55 USD de Contífico).
 - **Los módulos base van INCLUIDOS, no se venden** (catálogo de productos, establecimientos, contactos, certificado .p12,
   ajustes de la organización y notificaciones) y las capacidades técnicas que no son una función que el cliente elija
   (sincronización online/offline del POS, repositorio de documentos y métodos de pago de una venta): todos los necesitan para trabajar. Se marcan `"included": true` en

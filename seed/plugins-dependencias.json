@@ -248,7 +248,7 @@
         "finance.electronic_invoicing",
         "finance.general_ledger"
       ],
-      "description": "Lleva el control de cuanto le debe cada cliente a la empresa (cuentas por cobrar) y cuanto le debe la empresa a sus proveedores (cuentas por pagar), con fechas de vencimiento, pagos parciales y saldo pendiente. Genera los asientos en contabilidad general."
+      "description": "Lleva el control de cuanto le debe cada cliente a la empresa (cuentas por cobrar) y cuanto le debe la empresa a sus proveedores (cuentas por pagar), con fechas de vencimiento, pagos parciales y saldo pendiente. Incluye cobros y pagos, cuentas bancarias con importacion de extractos, conciliacion bancaria y flujo de caja proyectado. Genera los asientos en contabilidad general."
     },
     {
       "id": "finance.general_ledger",
@@ -258,19 +258,7 @@
       "phase": 4,
       "service": "accounting-service",
       "depends_on": [],
-      "description": "La contabilidad de la empresa: plan de cuentas, ejercicios y periodos con cierre, asientos de partida doble (debito/credito) con numeracion propia, reversas auditables, centros de costo y balance de comprobacion y libro mayor. Es la base para armar los estados financieros y para que el resto de los modulos contabilicen solos."
-    },
-    {
-      "id": "finance.bank_reconciliation",
-      "name": "Conciliacion bancaria",
-      "category": "Facturacion y Finanzas",
-      "status": "falta",
-      "phase": 5,
-      "service": null,
-      "depends_on": [
-        "finance.general_ledger"
-      ],
-      "description": "Compara los movimientos registrados en la contabilidad contra el estado de cuenta bancario real, senalando diferencias (cheques no cobrados, comisiones bancarias no registradas) para que ambos cuadren."
+      "description": "La contabilidad de la empresa: plan de cuentas, ejercicios y periodos con cierre, asientos de partida doble (debito/credito) con numeracion propia, reversas auditables, centros de costo, balance de comprobacion y libro mayor. Incluye los estados financieros (balance general y estado de resultados, con comparacion entre periodos) y es la base para que el resto de los modulos contabilicen solos."
     },
     {
       "id": "finance.budgets",
@@ -285,18 +273,6 @@
       "description": "Permite definir un presupuesto por periodo y categoria de gasto o ingreso, y comparar en tiempo real lo presupuestado contra lo realmente gastado o vendido."
     },
     {
-      "id": "finance.cash_flow",
-      "name": "Flujo de caja",
-      "category": "Facturacion y Finanzas",
-      "status": "falta",
-      "phase": 5,
-      "service": null,
-      "depends_on": [
-        "finance.general_ledger"
-      ],
-      "description": "Muestra las entradas y salidas de efectivo proyectadas y reales a lo largo del tiempo, para anticipar si la empresa tendra liquidez suficiente en las proximas semanas o meses."
-    },
-    {
       "id": "finance.fixed_assets",
       "name": "Activos fijos y depreciacion",
       "category": "Facturacion y Finanzas",
@@ -307,18 +283,6 @@
         "finance.general_ledger"
       ],
       "description": "Registra los activos de larga duracion de la empresa (maquinaria, vehiculos, equipos) y calcula automaticamente su depreciacion periodica segun el metodo contable elegido."
-    },
-    {
-      "id": "finance.financial_reports",
-      "name": "Reportes financieros (balance, estado de resultados)",
-      "category": "Facturacion y Finanzas",
-      "status": "parcial",
-      "phase": 5,
-      "service": null,
-      "depends_on": [
-        "finance.general_ledger"
-      ],
-      "description": "Genera los estados financieros formales (balance general, estado de resultados) a partir de los datos del libro mayor, listos para presentar a un contador, banco o autoridad fiscal."
     },
     {
       "id": "inventory.warehouses",
@@ -570,53 +534,52 @@
     },
     {
       "id": "projects.tasks_kanban",
-      "name": "Gestion de tareas (kanban/gantt)",
+      "name": "Proyectos y tareas",
       "category": "Proyectos",
-      "status": "falta",
+      "status": "hecho",
       "phase": 1,
-      "service": null,
+      "service": "projects-service",
       "depends_on": [
         "admin.multitenant"
       ],
-      "description": "Organiza el trabajo de un proyecto en tareas visualizadas en tablero kanban (por hacer, en progreso, hecho) o en linea de tiempo (gantt), con responsables y fechas limite."
+      "description": "Organiza el trabajo de tu equipo como en Asana: proyectos con vista de lista y tablero, tareas y subtareas con responsable y fecha, «Mis tareas» de cada persona y proyectos privados. Precio por empresa, no por usuario."
     },
     {
       "id": "projects.time_tracking",
-      "name": "Seguimiento de horas",
+      "name": "Registro de horas",
       "category": "Proyectos",
-      "status": "falta",
+      "status": "hecho",
       "phase": 2,
-      "service": null,
+      "service": "projects-service",
       "depends_on": [
         "projects.tasks_kanban"
       ],
-      "description": "Permite a cada miembro del equipo registrar cuantas horas dedico a una tarea o proyecto especifico, base para medir productividad o facturar horas a un cliente."
+      "description": "Cronómetro y registro manual de horas por tarea, facturables o no, con reporte por persona y proyecto."
     },
     {
       "id": "projects.resource_allocation",
-      "name": "Asignacion de recursos",
+      "name": "Carga de trabajo",
       "category": "Proyectos",
-      "status": "falta",
+      "status": "hecho",
       "phase": 2,
-      "service": null,
+      "service": "projects-service",
       "depends_on": [
-        "projects.tasks_kanban",
-        "hr.employees"
+        "projects.tasks_kanban"
       ],
-      "description": "Asigna personas del equipo a tareas o proyectos especificos, controlando su carga de trabajo total para evitar sobreasignacion."
+      "description": "Ve cuánto trabajo tiene asignado cada persona por semana y reparte tareas antes de que alguien se sature."
     },
     {
       "id": "projects.project_billing",
-      "name": "Facturacion por proyecto",
+      "name": "Facturación de proyectos",
       "category": "Proyectos",
-      "status": "falta",
+      "status": "hecho",
       "phase": 3,
-      "service": null,
+      "service": "projects-service",
       "depends_on": [
         "projects.time_tracking",
         "finance.electronic_invoicing"
       ],
-      "description": "Genera una factura al cliente basada en las horas registradas en un proyecto (facturacion por tiempo) o en hitos completados, conectando el trabajo real con el cobro."
+      "description": "Factura al cliente las horas o los hitos de un proyecto con factura electrónica del SRI, sin volver a digitar nada."
     },
     {
       "id": "purchasing.requests",
@@ -733,6 +696,7 @@
     },
     {
       "id": "comm.internal_chat",
+      "included": true,
       "name": "Chat interno",
       "category": "Comunicacion Interna",
       "status": "hecho",

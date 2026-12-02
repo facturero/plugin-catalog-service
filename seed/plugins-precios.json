@@ -17,12 +17,9 @@
   },
   "precios_cents": {
     "finance.electronic_invoicing": 999,
-    "finance.financial_reports": 999,
     "finance.accounts_receivable_payable": 799,
     "finance.general_ledger": 1499,
-    "finance.bank_reconciliation": 699,
     "finance.budgets": 599,
-    "finance.cash_flow": 499,
     "finance.fixed_assets": 699,
 
     "pos.core": 999,
@@ -73,7 +70,6 @@
     "bi.exports": 299,
     "bi.predictive_analytics": 1499,
 
-    "comm.internal_chat": 399,
     "comm.shared_calendar": 299,
 
     "ecommerce.online_catalog": 999,

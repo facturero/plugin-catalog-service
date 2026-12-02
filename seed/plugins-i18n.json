@@ -104,32 +104,20 @@
     "fr": { "name": "Facturation électronique", "description": "Génère des documents électroniques valides auprès de l'administration fiscale (en Équateur, le SRI) : elle calcule les taxes, construit le XML, le signe numériquement (XAdES-BES) avec le certificat .p12 de l'entreprise et gère le numéro séquentiel par point d'émission." }
   },
   "finance.accounts_receivable_payable": {
-    "en": { "name": "Accounts receivable / accounts payable", "description": "Tracks how much each customer owes the company (receivables) and how much the company owes its suppliers (payables), with due dates, partial payments and outstanding balance." },
-    "fr": { "name": "Comptes clients / comptes fournisseurs", "description": "Suit ce que chaque client doit à l'entreprise (créances) et ce que l'entreprise doit à ses fournisseurs (dettes), avec les échéances, les paiements partiels et le solde restant dû." }
+    "en": { "name": "Accounts receivable / accounts payable", "description": "Tracks how much each customer owes the company (receivables) and how much the company owes its suppliers (payables), with due dates, partial payments and outstanding balance. Includes receipts and payments, bank accounts with statement import, bank reconciliation and a projected cash flow." },
+    "fr": { "name": "Comptes clients / comptes fournisseurs", "description": "Suit ce que chaque client doit à l'entreprise (créances) et ce que l'entreprise doit à ses fournisseurs (dettes), avec les échéances, les paiements partiels et le solde restant dû. Inclut les encaissements et les paiements, les comptes bancaires avec import des relevés, le rapprochement bancaire et le flux de trésorerie prévisionnel." }
   },
   "finance.general_ledger": {
-    "en": { "name": "General ledger (ledger and journal)", "description": "The company's accounting: chart of accounts, fiscal years and periods with closing, double-entry journal entries (debit/credit) with their own numbering, auditable reversals, cost centres, and the trial balance and general ledger. It is the basis for the financial statements and for the other modules to post automatically." },
-    "fr": { "name": "Comptabilité générale (grand livre, journal)", "description": "La comptabilité de l'entreprise : plan comptable, exercices et périodes avec clôture, écritures en partie double (débit/crédit) avec numérotation propre, contrepassations auditables, centres de coûts, balance de vérification et grand livre. C'est la base des états financiers et de la comptabilisation automatique des autres modules." }
-  },
-  "finance.bank_reconciliation": {
-    "en": { "name": "Bank reconciliation", "description": "Compares the movements recorded in the accounts against the actual bank statement, flagging differences (uncashed cheques, unrecorded bank fees) so both sides match." },
-    "fr": { "name": "Rapprochement bancaire", "description": "Compare les mouvements enregistrés en comptabilité au relevé bancaire réel, en signalant les écarts (chèques non encaissés, frais bancaires non comptabilisés) afin que les deux concordent." }
+    "en": { "name": "General ledger (ledger and journal)", "description": "The company's accounting: chart of accounts, fiscal years and periods with closing, double-entry journal entries (debit/credit) with their own numbering, auditable reversals, cost centres, and the trial balance and general ledger. Includes the financial statements (balance sheet and income statement, with period comparison) and is the basis for the other modules to post automatically." },
+    "fr": { "name": "Comptabilité générale (grand livre, journal)", "description": "La comptabilité de l'entreprise : plan comptable, exercices et périodes avec clôture, écritures en partie double (débit/crédit) avec numérotation propre, contrepassations auditables, centres de coûts, balance de vérification et grand livre. Inclut les états financiers (bilan et compte de résultat, avec comparaison entre périodes) et sert de base à la comptabilisation automatique des autres modules." }
   },
   "finance.budgets": {
     "en": { "name": "Budget management", "description": "Lets you define a budget per period and expense or income category, and compare in real time what was budgeted against what was actually spent or sold." },
     "fr": { "name": "Gestion des budgets", "description": "Permet de définir un budget par période et par catégorie de dépense ou de recette, et de comparer en temps réel le budget prévu à ce qui a réellement été dépensé ou vendu." }
   },
-  "finance.cash_flow": {
-    "en": { "name": "Cash flow", "description": "Shows projected and actual cash inflows and outflows over time, so you can anticipate whether the company will have enough liquidity in the coming weeks or months." },
-    "fr": { "name": "Flux de trésorerie", "description": "Affiche les entrées et sorties de trésorerie prévues et réelles au fil du temps, afin d'anticiper si l'entreprise disposera de liquidités suffisantes dans les semaines ou mois à venir." }
-  },
   "finance.fixed_assets": {
     "en": { "name": "Fixed assets and depreciation", "description": "Records the company's long-lived assets (machinery, vehicles, equipment) and automatically computes their periodic depreciation using the chosen accounting method." },
     "fr": { "name": "Immobilisations et amortissement", "description": "Enregistre les actifs de longue durée de l'entreprise (machines, véhicules, équipements) et calcule automatiquement leur amortissement périodique selon la méthode comptable retenue." }
-  },
-  "finance.financial_reports": {
-    "en": { "name": "Financial reports (balance sheet, income statement)", "description": "Produces the formal financial statements (balance sheet, income statement) from the general ledger data, ready to present to an accountant, a bank or the tax authority." },
-    "fr": { "name": "Rapports financiers (bilan, compte de résultat)", "description": "Produit les états financiers formels (bilan, compte de résultat) à partir des données du grand livre, prêts à être présentés à un comptable, une banque ou l'administration fiscale." }
   },
 
   "inventory.warehouses": {
@@ -217,20 +205,20 @@
   },
 
   "projects.tasks_kanban": {
-    "en": { "name": "Task management (kanban/gantt)", "description": "Organizes a project's work into tasks shown on a kanban board (to do, in progress, done) or on a timeline (gantt), with owners and due dates." },
-    "fr": { "name": "Gestion des tâches (kanban/gantt)", "description": "Organise le travail d'un projet en tâches visualisées sur un tableau kanban (à faire, en cours, terminé) ou sur une ligne de temps (gantt), avec responsables et échéances." }
+    "en": { "name": "Projects and tasks", "description": "Organize your team's work the way you do in Asana: projects with list and board views, tasks and subtasks with an assignee and due date, everyone's \"My tasks\" and private projects. Priced per company, not per user." },
+    "fr": { "name": "Projets et tâches", "description": "Organisez le travail de votre équipe comme dans Asana : projets en vue liste et tableau, tâches et sous-tâches avec responsable et échéance, « Mes tâches » de chacun et projets privés. Prix par entreprise, pas par utilisateur." }
   },
   "projects.time_tracking": {
-    "en": { "name": "Time tracking", "description": "Lets each team member record how many hours they spent on a specific task or project — the basis for measuring productivity or billing hours to a client." },
-    "fr": { "name": "Suivi du temps", "description": "Permet à chaque membre de l'équipe d'enregistrer le nombre d'heures consacrées à une tâche ou à un projet précis, base pour mesurer la productivité ou facturer des heures à un client." }
+    "en": { "name": "Time tracking", "description": "Timer and manual time entries per task, billable or not, with reports by person and project." },
+    "fr": { "name": "Suivi du temps", "description": "Chronomètre et saisie manuelle des heures par tâche, facturables ou non, avec rapport par personne et par projet." }
   },
   "projects.resource_allocation": {
-    "en": { "name": "Resource allocation", "description": "Assigns team members to specific tasks or projects, tracking their total workload to avoid over-allocation." },
-    "fr": { "name": "Affectation des ressources", "description": "Affecte des membres de l'équipe à des tâches ou projets précis, en contrôlant leur charge de travail totale pour éviter la surcharge." }
+    "en": { "name": "Workload", "description": "See how much work each person has per week and rebalance tasks before anyone is overloaded." },
+    "fr": { "name": "Charge de travail", "description": "Voyez la charge de chaque personne par semaine et répartissez les tâches avant que quelqu'un soit débordé." }
   },
   "projects.project_billing": {
-    "en": { "name": "Project billing", "description": "Generates a customer invoice based on the hours logged on a project (time-and-materials billing) or on completed milestones, connecting actual work to what gets charged." },
-    "fr": { "name": "Facturation par projet", "description": "Génère une facture client à partir des heures enregistrées sur un projet (facturation au temps passé) ou des jalons atteints, reliant le travail réel à la facturation." }
+    "en": { "name": "Project billing", "description": "Invoice a project's hours or milestones to the customer as an SRI electronic invoice, without retyping anything." },
+    "fr": { "name": "Facturation de projets", "description": "Facturez au client les heures ou les jalons d'un projet par facture électronique du SRI, sans rien ressaisir." }
   },
 
   "purchasing.requests": {

@@ -73,13 +73,18 @@ describe('precios de los módulos (seed/plugins-precios.json)', () => {
       for (const id of ['pos.cash_sessions', 'pos.discounts_promotions']) expect(porId.has(id), id).toBe(false);
     });
 
-    it('contabilidad completa desde cero (facturar + por cobrar/pagar + libro mayor + reportes): 42,96 USD, por debajo de los 55 USD de Contífico', () => {
+    it('contabilidad completa desde cero (facturar + por cobrar/pagar con bancos + libro mayor con estados financieros): 32,97 USD, por debajo de los 55 USD de Contífico', () => {
       // La contabilidad ya no arrastra las cuentas por cobrar/pagar (se apoyan en ella, no al revés): el paquete completo
-      // se arma pidiendo las dos cosas, y el total no cambia respecto a cuando una exigía a la otra.
+      // se arma pidiendo las dos cosas. Desde el 2026-12-01 los estados financieros no se cobran aparte (van con el libro mayor):
+      // el paquete bajó de 42,96 a 32,97.
       const vistos = new Set<string>();
-      const total = ['finance.financial_reports', 'finance.accounts_receivable_payable'].reduce((suma, id) => suma + totalDesdeCero(id, vistos), 0);
-      expect(total).toBe(4296);
+      const total = ['finance.general_ledger', 'finance.accounts_receivable_payable'].reduce((suma, id) => suma + totalDesdeCero(id, vistos), 0);
+      expect(total).toBe(999 + 799 + 1499);
       expect(total).toBeLessThan(5500);
+    });
+
+    it('lo que ya trae otro módulo (conciliación y flujo de caja en CxC, estados financieros en el libro mayor) no se vende aparte', () => {
+      for (const id of ['finance.bank_reconciliation', 'finance.cash_flow', 'finance.financial_reports']) expect(porId.has(id), id).toBe(false);
     });
   });
 });
