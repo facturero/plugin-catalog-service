@@ -176,12 +176,34 @@
       "category": "Ventas y CRM",
       "status": "falta",
       "phase": 3,
-      "service": null,
+      "service": "sales-service",
       "depends_on": [
-        "crm.leads_pipeline",
         "infra.catalog_products"
       ],
-      "description": "Genera cotizaciones o presupuestos formales para un cliente antes de la venta, tomando productos y precios del catalogo. Si el cliente acepta, la cotizacion se puede convertir directamente en una orden o factura, evitando digitar todo de nuevo."
+      "description": "Prepara cotizaciones formales con los productos y precios de tu catálogo, calculadas igual que la factura (IVA incluido o no). Cada cotización tiene validez, se marca enviada, aceptada o rechazada, vence sola y se puede revisar en una versión nueva sin perder la anterior."
+    },
+    {
+      "id": "sales.orders",
+      "name": "Pedidos y despachos",
+      "category": "Ventas y CRM",
+      "status": "falta",
+      "phase": 4,
+      "service": "sales-service",
+      "depends_on": [
+        "finance.electronic_invoicing",
+        "inventory.warehouses"
+      ],
+      "description": "Registra los pedidos de tus clientes (desde una cotización o directos), aparta el stock al confirmarlos, controla el límite de crédito, despacha por partes con guía de remisión del SRI y factura lo despachado sin volver a digitar nada."
+    },
+    {
+      "id": "sales.price_lists",
+      "name": "Listas de precios y descuentos",
+      "category": "Ventas y CRM",
+      "status": "falta",
+      "phase": 4,
+      "service": "sales-service",
+      "depends_on": [],
+      "description": "Define listas de precios por cliente o por tipo de cliente, precios por cantidad y el descuento máximo que puede dar cada vendedor; se aplican solas en cotizaciones y pedidos."
     },
     {
       "id": "crm.surveys",

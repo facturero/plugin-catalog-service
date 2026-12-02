@@ -39,6 +39,8 @@
     "crm.support_tickets": 799,
     "crm.marketing_automation": 1299,
     "crm.quotes": 599,
+    "sales.orders": 999,
+    "sales.price_lists": 499,
     "crm.surveys": 399,
     "crm.customer_portal": 999,
 

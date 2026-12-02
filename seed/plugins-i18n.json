@@ -83,8 +83,16 @@
     "fr": { "name": "Automatisation marketing / e-mailing", "description": "Permet de créer et d'envoyer des campagnes d'e-mailing segmentées selon les étiquettes ou attributs des clients (ex. clients VIP uniquement), et d'automatiser des séquences comme l'e-mail de bienvenue ou le rappel de panier abandonné." }
   },
   "crm.quotes": {
-    "en": { "name": "Quotes and estimates", "description": "Generates formal quotes or estimates for a customer before the sale, pulling products and prices from the catalog. If the customer accepts, the quote can be turned straight into an order or invoice, with no need to retype anything." },
-    "fr": { "name": "Devis et estimations", "description": "Génère des devis ou estimations formels pour un client avant la vente, en reprenant les produits et prix du catalogue. Si le client accepte, le devis peut être converti directement en commande ou en facture, sans avoir à tout ressaisir." }
+    "en": { "name": "Quotes and estimates", "description": "Prepare formal quotes with the products and prices in your catalog, calculated exactly like the invoice (tax included or not). Each quote has a validity date, is marked sent, accepted or rejected, expires on its own and can be revised as a new version without losing the previous one." },
+    "fr": { "name": "Devis et estimations", "description": "Préparez des devis formels avec les produits et les prix de votre catalogue, calculés exactement comme la facture (TVA incluse ou non). Chaque devis a une date de validité, est marqué envoyé, accepté ou refusé, expire tout seul et peut être révisé dans une nouvelle version sans perdre la précédente." }
+  },
+  "sales.orders": {
+    "en": { "name": "Sales orders and deliveries", "description": "Record your customers' orders (from a quote or directly), reserve stock when you confirm them, enforce the credit limit, deliver in parts with an SRI delivery guide and invoice what was delivered without retyping anything." },
+    "fr": { "name": "Commandes et livraisons", "description": "Enregistrez les commandes de vos clients (depuis un devis ou directement), réservez le stock à la confirmation, contrôlez la limite de crédit, livrez en plusieurs fois avec le bon de livraison du SRI et facturez ce qui a été livré sans rien ressaisir." }
+  },
+  "sales.price_lists": {
+    "en": { "name": "Price lists and discounts", "description": "Define price lists per customer or customer type, quantity price breaks and the maximum discount each salesperson can give; they apply automatically to quotes and orders." },
+    "fr": { "name": "Listes de prix et remises", "description": "Définissez des listes de prix par client ou type de client, des prix par quantité et la remise maximale que chaque vendeur peut accorder ; elles s'appliquent seules aux devis et aux commandes." }
   },
   "crm.surveys": {
     "en": { "name": "Satisfaction surveys (NPS, CSAT)", "description": "Sends satisfaction surveys (NPS: how likely you are to recommend us; CSAT: how satisfied you were) after a purchase or a closed ticket, and aggregates the results into a score per customer or per period." },
